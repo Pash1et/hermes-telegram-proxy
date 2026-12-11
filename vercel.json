@@ -11,12 +11,12 @@
       "destination": "/api/healthz"
     },
     {
-      "source": "/bot/:path*",
-      "destination": "/api/bot/:path*"
+      "source": "/bot:token/:path*",
+      "destination": "/api/bot:token/:path*"
     },
     {
-      "source": "/file/bot/:path*",
-      "destination": "/api/file/bot/:path*"
+      "source": "/file/bot:token/:path*",
+      "destination": "/api/file/bot:token/:path*"
     }
   ]
 }
